@@ -99,7 +99,7 @@ The program will display information about all vehicles and their assigned drive
 
 ## 4. Screenshots
 
-![Program output](docs/screenshots/program-output.png)
+![Program output](docs/screenshots/Output.png)
 
 The output shows that:
 
